@@ -15,7 +15,7 @@ namespace Example5.Controllers
 
         public ActionResult About()
         {
-            ViewBag.Message = "Your application description page.";
+            ViewBag.Message = "Grade Calculator ASP.NET MVC application.";
 
             return View();
         }
