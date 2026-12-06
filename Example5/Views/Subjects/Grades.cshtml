@@ -1,0 +1,64 @@
+﻿
+@{
+    ViewBag.Title = "Grades";
+}
+
+<h2>Grades</h2>
+
+<h3>Grade Calculator</h3>
+
+@{
+
+/*
+//Better to refactor the logic to the controller, but for this example, we will keep it here in the view.
+
+var letter = "";
+
+if (Request.HttpMethod == "POST")
+{
+    // Handle POST logic here, e.g., process form data
+    var marks = Convert.ToDecimal(Request["txtGrade"]);
+
+    if (marks >= 90)
+    {
+        letter = "HD";
+    }
+    else if (marks >= 70)
+    {
+        letter = "D";
+    }
+    else if (marks >= 60)
+    {
+        letter = "C";
+    }
+    else if (marks >= 50)
+    {
+        letter = "P";
+    }
+    else
+    {
+        letter = "F";
+    }
+
+}
+
+ViewBag.Letter=letter;
+*/
+
+}
+
+
+<form action="" method="POST">
+ Grade:
+ <br><input type="text" name="txtGrade">
+ <p><input type="submit" name="Get Letter">
+</form>
+
+@{
+
+    if (ViewBag.letter != "")
+    {
+        <h4> Letter: <span style="color:red"> @ViewBag.Letter</span></h4>
+    }
+}
+
